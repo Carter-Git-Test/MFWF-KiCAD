@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9909153f-159b-4723-a0fd-6e6bc4d75175")
+	(paper "A4")
+	(lib_symbols)
+	(global_label ""
+		(shape bidirectional)
+		(at 180.34 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8e330850-3579-48a3-b07b-8494205a3afd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.6905 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+)

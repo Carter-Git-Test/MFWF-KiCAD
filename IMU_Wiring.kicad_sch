@@ -1,0 +1,513 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "522d7829-8c86-4c40-a34a-dab91bafdd54")
+	(paper "A4")
+	(lib_symbols
+		(symbol "MIKROE-3776:6DOF_IMU_7_Click"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "6DOF_IMU_7_click"
+				(at 1.524 -16.256 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "6DOF_IMU_7_Click_1_1"
+				(rectangle
+					(start -6.35 6.35)
+					(end 8.89 -17.78)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin output line
+					(at -8.89 5.08 0)
+					(length 2.54)
+					(name "NC/AN"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "NC/RST"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "NC/CS"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "NC/SCK"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "NC/MISO"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -7.62 0)
+					(length 2.54)
+					(name "NC/MOSI"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -10.16 0)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -12.7 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 5.08 180)
+					(length 2.54)
+					(name "INT2/PWM"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 2.54 180)
+					(length 2.54)
+					(name "INT1/INT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "NC/RX"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 -2.54 180)
+					(length 2.54)
+					(name "NC/TX"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 -5.08 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 -7.62 180)
+					(length 2.54)
+					(name "SDA/"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -10.16 180)
+					(length 2.54)
+					(name "NC/5V"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -12.7 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(hierarchical_label "IMU_3V3"
+		(shape input)
+		(at 72.39 99.06 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right)
+		)
+		(uuid "54e1bc50-5ce5-48e6-95b2-cb2dd2b1c905")
+	)
+	(hierarchical_label "IMU_GND"
+		(shape input)
+		(at 92.71 101.6 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "9f8cd595-41d4-4097-971c-1cef6a6d7ec8")
+	)
+	(hierarchical_label "IMU_5V"
+		(shape input)
+		(at 92.71 99.06 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "b236643d-d5cf-4152-aa9f-64c3f52c7b3b")
+	)
+	(hierarchical_label "IMU_GND"
+		(shape input)
+		(at 72.39 101.6 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right)
+		)
+		(uuid "c285634e-62f3-4804-b356-f263888c411f")
+	)
+	(symbol
+		(lib_id "MIKROE-3776:6DOF_IMU_7_Click")
+		(at 81.28 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4570de83-134b-4877-ade8-7c7664efdcc6")
+		(property "Reference" "6DOF_IMU_7_click1"
+			(at 82.55 77.47 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 82.55 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "71e73b9e-5922-46cb-a725-e4075bbf4f40")
+		)
+		(pin "14"
+			(uuid "40fe7d8f-7b9f-4341-94d7-31fabd0ae0e7")
+		)
+		(pin "11"
+			(uuid "7503b87c-ce60-4828-aa09-8883fdd9d268")
+		)
+		(pin "9"
+			(uuid "f28b352a-7543-43f8-a5e6-96f0c10ac90b")
+		)
+		(pin "12"
+			(uuid "b040e715-31a1-41ec-9b76-c4993ee5f979")
+		)
+		(pin "3"
+			(uuid "d41646fb-fbce-4688-bba8-355e0249a3b1")
+		)
+		(pin "2"
+			(uuid "eaa63397-4fec-4272-8be0-a37f52c46a8e")
+		)
+		(pin "4"
+			(uuid "274fb7ff-df94-4276-950f-57cddda117fb")
+		)
+		(pin "6"
+			(uuid "7efeb040-085f-4e2a-80a8-d2e9389d3c86")
+		)
+		(pin "15"
+			(uuid "a50a68ae-27b2-4f42-ab46-7faad4c4f989")
+		)
+		(pin "8"
+			(uuid "7eaa3704-088c-4388-b8f5-62cd28ee900e")
+		)
+		(pin "5"
+			(uuid "cb477cd6-a09e-44ec-9633-682bfc279da6")
+		)
+		(pin "7"
+			(uuid "de31dba4-fa2a-4812-a858-701c2b2589ec")
+		)
+		(pin "16"
+			(uuid "faf8fd9d-f2a4-464f-882a-753cea38d8ae")
+		)
+		(pin "13"
+			(uuid "11f7ed97-f8fc-4ce7-89d4-82e99cffb09f")
+		)
+		(pin "10"
+			(uuid "57febbaf-800a-44be-865a-8aa752556e52")
+		)
+		(instances
+			(project ""
+				(path "/0b4af83a-fac0-4c0b-b526-c2a9b3244c51/0ae782ac-02bb-4614-bab0-4f3438487dd6"
+					(reference "6DOF_IMU_7_click1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
