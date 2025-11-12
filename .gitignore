@@ -1,0 +1,23 @@
+# KiCad backup and autosave files
+*.bak
+*.bck
+*.kicad_prl
+*.kicad_sch-bak
+*.tmp
+
+# Simulation or output files
+*.log
+*.net
+*.xml
+*.csv
+
+# Generated fabrication files
+*.gbr
+*.drl
+*.zip
+fabrication_outputs/
+plot/
+
+# System files
+.DS_Store
+Thumbs.db
